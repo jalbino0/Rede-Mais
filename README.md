@@ -28,19 +28,13 @@ O projeto foi desenvolvido na **FIAP**, na disciplina de **Cross-Platform Applic
 
 ---
 
-## Repositórios
+## Repositório
 
 ### Projeto atual
 
 Repositório principal, contendo a versão funcional do Rede+:
 
 [github.com/jalbino0/Rede-Mais](https://github.com/jalbino0/Rede-Mais)
-
-### CP4 — versão Beta
-
-Repositório correspondente à etapa inicial do projeto, com conceito, identidade visual, Design System e primeira versão da interface:
-
-[github.com/jalbino0/Rede-Mais-Beta](https://github.com/jalbino0/Rede-Mais-Beta)
 
 ---
 
